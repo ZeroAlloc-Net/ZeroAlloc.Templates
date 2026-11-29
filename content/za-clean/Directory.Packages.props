@@ -8,7 +8,7 @@
   <ItemGroup>
     <!-- ZeroAlloc.* ecosystem (confirmed shipped versions). -->
     <PackageVersion Include="ZeroAlloc.Mapping" Version="2.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.1" />
+    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.2" />
     <PackageVersion Include="ZeroAlloc.Results" Version="2.0.0" />
     <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.1" />
@@ -23,10 +23,10 @@
     <PackageVersion Include="ZeroAlloc.Rest" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.SystemTextJson" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.Resilience" Version="4.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.1" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.2" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.2" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.2" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.2" />
     <PackageVersion Include="ZeroAlloc.Inject.Generator" Version="2.0.1" />
     <!-- ZeroAlloc.ORM + AdoNet.Async substrate (replaces EF Core 10).
          [Command] partial methods take an optional IAsyncDbTransaction
