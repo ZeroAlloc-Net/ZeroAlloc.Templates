@@ -54,7 +54,7 @@
          transitively at 10.0.2. Pin it to the patched 10.0.16 via transitive pinning. Drop once the
          parent packages resolve 10.0.16 or later on their own. -->
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="2.21.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.4" />
     <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
     <!-- OpenTelemetry. -->
     <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.21.0" />
