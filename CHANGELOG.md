@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.17.4](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/compare/ZeroAlloc.Templates-v0.17.3...ZeroAlloc.Templates-v0.17.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** patch NuGet advisories from the 2026-12-08 .NET release ([b8518a3](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/commit/b8518a3d5462fbfce2d9572d57aeec3a92d0b78a))
+
 ## [0.17.3](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/compare/ZeroAlloc.Templates-v0.17.2...ZeroAlloc.Templates-v0.17.3) (2026-11-23)
 
 
