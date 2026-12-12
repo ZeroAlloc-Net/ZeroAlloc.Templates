@@ -26,11 +26,11 @@ The repo-root copies serve the template-tooling projects (smoke test + template 
 
 **CI enforces they stay identical** via the drift-guard step in the `build` job of `.github/workflows/ci.yml`, which compares the root copy with both templates. When bumping a package version, **edit all three copies**. CI will refuse to merge if they differ.
 
-`global.json` is deliberately **not** duplicated. The root pins SDK 11 (`11.0.100`), so the smoke tests can target net10.0 and net11.0. Each `content/<template>/global.json` pins SDK 10 (`10.0.404`), the one the scaffolded app targets; it stays on net10.0 until the template offers a framework choice. Bump each pin on its own.
+`global.json` is deliberately **not** duplicated. The root pins SDK 11 (`11.0.101`), so the smoke tests can target net10.0 and net11.0. Each `content/<template>/global.json` pins SDK 10 (`10.0.405`), the one the scaffolded app targets; it stays on net10.0 until the template offers a framework choice. Bump each pin on its own.
 
 ## 3. Verify before commit
 
-SDKs: the root `global.json` pins SDK 11.0.100, and both `content/*/global.json` pin 10.0.404 with `rollForward: latestMinor`, which cannot select SDK 11, so commands run inside a template folder need SDK 10.0.404 or a later SDK 10 too. Runtimes: the smoke tests multi-target `net10.0` and `net11.0`, so the .NET 10 and .NET 11 runtimes must both be installed. The content test projects target `net10.0` only.
+SDKs: the root `global.json` pins SDK 11.0.101, and both `content/*/global.json` pin 10.0.405 with `rollForward: latestMinor`, which cannot select SDK 11, so commands run inside a template folder need SDK 10.0.405 or a later SDK 10 too. Runtimes: the smoke tests multi-target `net10.0` and `net11.0`, so the .NET 10 and .NET 11 runtimes must both be installed. The content test projects target `net10.0` only.
 
 CI commands, by job in `.github/workflows/ci.yml`. The `build-vs` job repeats the `build` content steps for `content/za-vertical-slice/MyApp.slnx`.
 
