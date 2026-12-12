@@ -10,19 +10,10 @@ namespace MyApp.Infrastructure.Persistence;
 public static class NpgsqlConnectionStrings
 {
     /// <summary>
-    /// Turns on two Npgsql settings that the connection string does not set itself. Both are off
-    /// by default in Npgsql.
-    /// <list type="bullet">
-    /// <item><c>Max Auto Prepare</c>: Npgsql prepares a statement once it has run a few times on a
-    /// physical connection, so the server skips parse and plan on every later call. Every
-    /// statement in this app repeats.</item>
-    /// <item><c>Multiplexing</c>: commands from concurrent requests share physical connections and
-    /// are written to the socket in batches, instead of each request holding a connection for
-    /// its whole round trip. It needs the async Npgsql API throughout, which ZA.ORM uses, and it
-    /// keeps no session state between commands: no <c>SET</c>, temporary tables or
-    /// <c>LISTEN</c> outside a transaction. Add <c>Multiplexing=false</c> to the connection
-    /// string if your code needs those.</item>
-    /// </list>
+    /// Turns on <c>Max Auto Prepare</c> when the connection string does not set it. It is off by
+    /// default in Npgsql: Npgsql prepares a statement once it has run a few times on a physical
+    /// connection, so the server skips parse and plan on every later call. Every statement in this
+    /// app repeats. Npgsql 11 removed multiplexing, so this no longer sets it.
     /// </summary>
     public static string WithThroughputDefaults(string connectionString)
     {
@@ -34,10 +25,6 @@ public static class NpgsqlConnectionStrings
         if (!explicitlySet.ContainsKey("Max Auto Prepare"))
         {
             builder.MaxAutoPrepare = 20;
-        }
-        if (!explicitlySet.ContainsKey("Multiplexing"))
-        {
-            builder.Multiplexing = true;
         }
         return builder.ConnectionString;
     }

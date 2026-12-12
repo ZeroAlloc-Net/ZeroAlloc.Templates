@@ -63,8 +63,8 @@ var dbProvider = builder.Configuration.GetValue<string>("Database:Provider") ?? 
 var connectionString = builder.Configuration.GetConnectionString("Default")
     ?? "Data Source=app.db";
 
-// Postgres gets Npgsql auto-prepare and multiplexing unless the connection string
-// sets them; NpgsqlConnectionStrings explains both and how to opt out.
+// Postgres gets Npgsql auto-prepare unless the connection string
+// sets it; NpgsqlConnectionStrings explains it.
 var isPostgres = string.Equals(dbProvider, "Postgres", StringComparison.OrdinalIgnoreCase);
 var appConnectionString = isPostgres
     ? MyApp.Persistence.NpgsqlConnectionStrings.WithThroughputDefaults(connectionString)
