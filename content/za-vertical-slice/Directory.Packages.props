@@ -11,8 +11,8 @@
     <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.3" />
     <PackageVersion Include="ZeroAlloc.Results" Version="2.0.0" />
     <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.2" />
-    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.1" />
+    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.2" />
     <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Validation.Inject" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Inject" Version="2.0.2" />
