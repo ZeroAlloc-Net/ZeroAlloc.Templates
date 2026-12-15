@@ -8,14 +8,14 @@
   <ItemGroup>
     <!-- ZeroAlloc.* ecosystem (confirmed shipped versions). -->
     <PackageVersion Include="ZeroAlloc.Mapping" Version="2.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.2" />
+    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.3" />
     <PackageVersion Include="ZeroAlloc.Results" Version="2.0.0" />
-    <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Validation.Inject" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Inject" Version="2.0.1" />
+    <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Validation.Inject" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Inject" Version="2.0.2" />
     <PackageVersion Include="ZeroAlloc.Authorization" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Authorization.Generator" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Telemetry" Version="2.0.1" />
@@ -23,11 +23,11 @@
     <PackageVersion Include="ZeroAlloc.Rest" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.SystemTextJson" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.Resilience" Version="4.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Inject.Generator" Version="2.0.1" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Inject.Generator" Version="2.0.2" />
     <!-- ZeroAlloc.ORM + AdoNet.Async substrate (replaces EF Core 10).
          [Command] partial methods take an optional IAsyncDbTransaction
          parameter, so multi-statement aggregate writes participate
@@ -36,8 +36,8 @@
     <PackageVersion Include="ZeroAlloc.ORM" Version="3.0.2" />
     <PackageVersion Include="ZeroAlloc.ORM.Abstractions" Version="3.0.2" />
     <PackageVersion Include="ZeroAlloc.ORM.Generator" Version="3.0.2" />
-    <PackageVersion Include="AdoNet.Async" Version="2.0.0" />
-    <PackageVersion Include="AdoNet.Async.Adapters" Version="2.0.0" />
+    <PackageVersion Include="AdoNet.Async" Version="2.0.1" />
+    <PackageVersion Include="AdoNet.Async.Adapters" Version="2.0.1" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
     <!-- CVE-2025-6965 / GHSA-2m69-gcr7-jv3q: Microsoft.Data.Sqlite pulls
          SQLitePCLRaw.lib.e_sqlite3 2.1.11 (bundles SQLite < 3.50.2). Pin the native
