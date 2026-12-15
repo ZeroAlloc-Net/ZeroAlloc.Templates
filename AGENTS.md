@@ -4,6 +4,10 @@
 
 For agents working on a scaffolded `dotnet new za-clean` output, see [content/za-clean/AGENTS.md](content/za-clean/AGENTS.md). The `za-vertical-slice` template has its own [content/za-vertical-slice/AGENTS.md](content/za-vertical-slice/AGENTS.md).
 
+## Product-line standards
+
+This repository is part of a .NET product line. Read the [product-line standards](https://github.com/MarcelRoozekrans/product-line/blob/main/standards.md) before changing anything: they hold the rules for every product, including how to build (a failing test first, the cause before a fix, build and test output before calling work done) and what may appear in commits, pull requests and issues. Build sessions do not use superpowers. This file adds what is specific to this repository.
+
 ## 1. Repo split
 
 This repo has two distinct surfaces:
