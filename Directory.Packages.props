@@ -8,14 +8,14 @@
   <ItemGroup>
     <!-- ZeroAlloc.* ecosystem (confirmed shipped versions). -->
     <PackageVersion Include="ZeroAlloc.Mapping" Version="2.0.1" />
-    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.2" />
+    <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.3" />
     <PackageVersion Include="ZeroAlloc.Results" Version="2.0.0" />
-    <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Validation.Inject" Version="3.0.1" />
-    <PackageVersion Include="ZeroAlloc.Inject" Version="2.0.1" />
+    <PackageVersion Include="ZeroAlloc.ValueObjects" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Serialisation" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Serialisation.SystemTextJson" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Validation.Inject" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Inject" Version="2.0.2" />
     <PackageVersion Include="ZeroAlloc.Authorization" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Authorization.Generator" Version="3.0.1" />
     <PackageVersion Include="ZeroAlloc.Telemetry" Version="2.0.1" />
@@ -23,11 +23,11 @@
     <PackageVersion Include="ZeroAlloc.Rest" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.SystemTextJson" Version="4.0.2" />
     <PackageVersion Include="ZeroAlloc.Rest.Resilience" Version="4.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.2" />
-    <PackageVersion Include="ZeroAlloc.Inject.Generator" Version="2.0.1" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Validation" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Authorization" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Telemetry" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Mediator.Generator" Version="7.0.3" />
+    <PackageVersion Include="ZeroAlloc.Inject.Generator" Version="2.0.2" />
     <!-- ZeroAlloc.ORM + AdoNet.Async substrate (replaces EF Core 10).
          [Command] partial methods take an optional IAsyncDbTransaction
          parameter, so multi-statement aggregate writes participate
@@ -36,9 +36,9 @@
     <PackageVersion Include="ZeroAlloc.ORM" Version="3.0.2" />
     <PackageVersion Include="ZeroAlloc.ORM.Abstractions" Version="3.0.2" />
     <PackageVersion Include="ZeroAlloc.ORM.Generator" Version="3.0.2" />
-    <PackageVersion Include="AdoNet.Async" Version="2.0.0" />
-    <PackageVersion Include="AdoNet.Async.Adapters" Version="2.0.0" />
-    <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+    <PackageVersion Include="AdoNet.Async" Version="2.0.1" />
+    <PackageVersion Include="AdoNet.Async.Adapters" Version="2.0.1" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
     <!-- CVE-2025-6965 / GHSA-2m69-gcr7-jv3q: Microsoft.Data.Sqlite pulls
          SQLitePCLRaw.lib.e_sqlite3 2.1.11 (bundles SQLite < 3.50.2). Pin the native
          binary to 3.50.3 (SQLite 3.50.3) via transitive pinning. core/provider stay
@@ -53,13 +53,13 @@
     <!-- GHSA-jhxf-6qff-p2jg: Microsoft.Bcl.Cryptography 10.0.0-10.0.15 is vulnerable and is pulled in
          transitively at 10.0.2. Pin it to the patched 10.0.16 via transitive pinning. Drop once the
          parent packages resolve 10.0.16 or later on their own. -->
-    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.4" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.5.0" />
     <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
     <!-- OpenTelemetry. -->
-    <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
     <!-- Test stack. -->
@@ -75,6 +75,6 @@
     <PackageVersion Include="NBomber.Http" Version="7.0.0" />
     <!-- Analyzers (injected by Directory.Build.props for non-template projects). -->
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.344" />
-    <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1" />
+    <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
   </ItemGroup>
 </Project>
