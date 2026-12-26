@@ -74,7 +74,7 @@
     <PackageVersion Include="NBomber" Version="6.7.1" />
     <PackageVersion Include="NBomber.Http" Version="7.0.0" />
     <!-- Analyzers (injected by Directory.Build.props for non-template projects). -->
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.359" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.362" />
     <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
   </ItemGroup>
 </Project>
