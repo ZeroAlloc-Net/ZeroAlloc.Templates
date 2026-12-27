@@ -55,7 +55,7 @@
          parent packages resolve 10.0.16 or later on their own. -->
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageVersion Include="Scalar.AspNetCore" Version="3.6.0" />
-    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
+    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.26.0" />
     <!-- OpenTelemetry. -->
     <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
