@@ -282,7 +282,7 @@ Per-primitive comparisons against the ecosystem alternatives. These blocks are r
 
 #### Mapping
 <!-- MAPPING:START -->
-_Imported from ZA.Mapping — last refreshed 2026-12-07._
+_Imported from ZA.Mapping — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-17_
 
@@ -365,7 +365,7 @@ Affinity=00000000000000010100  LaunchCount=3
 
 #### Mediator
 <!-- MEDIATOR:START -->
-_Imported from ZA.Mediator — last refreshed 2026-12-07._
+_Imported from ZA.Mediator — last refreshed 2026-12-28._
 
 | Operation | MediatR time | ZA Alloc | MediatR Alloc |
 |---|---:|---:|---:|
@@ -393,23 +393,23 @@ A handler that holds state is still created on every call, so state never leaks 
 
 #### Validation
 <!-- VALIDATION:START -->
-_Imported from ZA.Validation — last refreshed 2026-12-07._
+_Imported from ZA.Validation — last refreshed 2026-12-28._
 
-_Last refreshed: 2026-10-21, against FluentValidation 12.2.0. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published. Speedups are FluentValidation's mean divided by ZeroAlloc's, from the same BenchmarkDotNet run._
+_Last refreshed: 2026-12-15, against FluentValidation 12.2.0. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published. Speedups are FluentValidation's mean divided by ZeroAlloc's, from the same BenchmarkDotNet run._
 
 | Scenario | Speedup (valid) | Speedup (invalid) | ZA alloc (valid) | FV alloc (valid) | ZA alloc (invalid) | FV alloc (invalid) |
 |---|---:|---:|---:|---:|---:|---:|
-| Flat | **22.7×** | 68.8× | **0 B** | 664 B | 120 B | 5,408 B |
-| Nested | **100.3×** | 20.9× | **0 B** | 1,488 B | 488 B | 6,328 B |
-| Collection (3 items) | **145.0×** | 25.5× | **0 B** | 3,528 B | 592 B | 11,640 B |
-| Precision and enum | **61.1×** | 129.0× | **0 B** | 816 B | 88 B | 6,824 B |
+| Flat | **24.5×** | 62.5× | **0 B** | 696 B | 120 B | 5,216 B |
+| Nested | **128.0×** | 33.7× | **0 B** | 1,488 B | 368 B | 6,032 B |
+| Collection (3 items) | **183.7×** | 28.4× | **0 B** | 3,528 B | 392 B | 11,264 B |
+| Precision and enum | **42.5×** | 108.3× | **0 B** | 816 B | 88 B | 6,593 B |
 
-ZeroAlloc.Validation is **22.7–145.0× faster** than FluentValidation 12 on the valid path with **zero heap allocation**. On the invalid path it is 20.9–129.0× faster and allocates 13.0–77.5× less. FluentValidation allocates on every call, valid or not, for its per-call `List<ValidationFailure>` and validation context.
+ZeroAlloc.Validation is **24.5–183.7× faster** than FluentValidation 12 on the valid path with **zero heap allocation**. On the invalid path it is 28.4–108.3× faster and allocates 16.4–74.9× less. FluentValidation allocates on every call, valid or not, for its per-call `List<ValidationFailure>` and validation context.
 <!-- VALIDATION:END -->
 
 #### Inject
 <!-- INJECT:START -->
-_Imported from ZA.Inject — last refreshed 2026-12-07._
+_Imported from ZA.Inject — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-17_
 
@@ -451,7 +451,7 @@ The **ZA.Inject Container** creates the MS DI fallback scope only on first fallb
 
 #### Results
 <!-- RESULTS:START -->
-_Imported from ZA.Results — last refreshed 2026-12-07._
+_Imported from ZA.Results — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -482,7 +482,7 @@ ErrorOr and FluentResults allocate per-failure because their error types (`Error
 
 #### ValueObjects
 <!-- VALUEOBJECTS:START -->
-_Imported from ZA.ValueObjects — last refreshed 2026-12-07._
+_Imported from ZA.ValueObjects — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -505,7 +505,7 @@ History: the previous single-property `ToString` allocated ~72 B per call and `G
 
 #### Specification
 <!-- SPECIFICATION:START -->
-_Imported from ZA.Specification — last refreshed 2026-12-07._
+_Imported from ZA.Specification — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21 — Ardalis.Specification 9.3.1, .NET 10.0.13, BenchmarkDotNet v0.15.8, Windows 11 on an otherwise idle i9-12900HK; out of process, three launches, pinned to two performance cores. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published._
 
@@ -526,7 +526,7 @@ ZA.Specification's `IsSatisfiedBy` is a direct, non-virtual call on a struct val
 
 #### StateMachine
 <!-- STATEMACHINE:START -->
-_Imported from ZA.StateMachine — last refreshed 2026-12-07._
+_Imported from ZA.StateMachine — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21. Stateless 5.20.1, BenchmarkDotNet v0.15.8, .NET 10.0.13, Windows 11 on an otherwise idle i9-12900HK; out of process, three launches, pinned to two performance cores. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published._
 
@@ -546,7 +546,7 @@ This is the apples-to-apples comparison for cyclic state machines — a per-requ
 
 #### Resilience
 <!-- RESILIENCE:START -->
-_Imported from ZA.Resilience — last refreshed 2026-12-07._
+_Imported from ZA.Resilience — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21. Polly.Core 8.8.0, BenchmarkDotNet 0.15.8, .NET 10.0.13 on Windows 11, i9-12900HK, on an otherwise idle machine. Every benchmark ran out of process in three launches, pinned to two performance cores. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published._
 
@@ -579,7 +579,7 @@ Rate-limit and timeout limits in the all-policies harness are set to `int.MaxVal
 
 #### Rest
 <!-- REST:START -->
-_Imported from ZA.Rest — last refreshed 2026-12-07._
+_Imported from ZA.Rest — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -598,7 +598,7 @@ ZeroAlloc.Rest is **1.1–2.0× faster than Refit** across every shape of call (
 
 #### Serialisation
 <!-- SERIALISATION:START -->
-_Imported from ZA.Serialisation — last refreshed 2026-12-07._
+_Imported from ZA.Serialisation — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -646,7 +646,7 @@ The dispatcher's `Serialize(object, Type)` returns memory the caller owns, so th
 
 #### Cache
 <!-- CACHE:START -->
-_Imported from ZA.Cache — last refreshed 2026-12-07._
+_Imported from ZA.Cache — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-17_
 
@@ -678,7 +678,7 @@ Every benchmark ran out of process in three launches on an otherwise idle machin
 
 #### Telemetry
 <!-- TELEMETRY:START -->
-_Imported from ZA.Telemetry — last refreshed 2026-12-07._
+_Imported from ZA.Telemetry — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -700,7 +700,7 @@ Neither wrapper allocates in the no-listeners path. Against the uninstrumented d
 
 #### Notify
 <!-- NOTIFY:START -->
-_Imported from ZA.Notify — last refreshed 2026-12-07._
+_Imported from ZA.Notify — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-11-21_
 
@@ -741,7 +741,7 @@ Version 1.3 allocated 40 B for the `string` property with subscribers and 88 B f
 
 #### Scheduling
 <!-- SCHEDULING:START -->
-_Imported from ZA.Scheduling — last refreshed 2026-12-07._
+_Imported from ZA.Scheduling — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21. Allocations are exact. Speed is shown as same-run ratios; absolute timings are not published._
 
@@ -778,7 +778,7 @@ dotnet run -c Release -- --filter '*CoravelComparisonBenchmark*' '*NaiveTimerOve
 
 #### Outbox
 <!-- OUTBOX:START -->
-_Imported from ZA.Outbox — last refreshed 2026-12-07._
+_Imported from ZA.Outbox — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-21_
 
@@ -807,7 +807,7 @@ The value of the abstraction is the `[OutboxMessage]` attribute + the typed writ
 
 #### EventSourcing
 <!-- EVENTSOURCING:START -->
-_Imported from ZA.EventSourcing — last refreshed 2026-12-07._
+_Imported from ZA.EventSourcing — last refreshed 2026-12-28._
 
 _Last refreshed: 2026-10-17_
 
