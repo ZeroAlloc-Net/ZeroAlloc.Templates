@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.17.5](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/compare/ZeroAlloc.Templates-v0.17.4...ZeroAlloc.Templates-v0.17.5) (2026-12-30)
+
+
+### Bug Fixes
+
+* describe both templates in the package description ([#745](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/issues/745)) ([2c7f683](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/commit/2c7f6838e3c33ed82123e0f4de931303c36c74cb))
+
 ## [0.17.4](https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates/compare/ZeroAlloc.Templates-v0.17.3...ZeroAlloc.Templates-v0.17.4) (2026-12-13)
 
 
