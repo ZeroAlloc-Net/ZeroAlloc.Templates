@@ -61,8 +61,8 @@
     <PackageType>Template</PackageType>
     <PackageId>ZeroAlloc.Templates</PackageId>
     <Title>ZeroAlloc.Templates</Title>
-    <Description>Clean Architecture Web API template for the ZeroAlloc.* ecosystem.</Description>
-    <PackageTags>dotnet-new;templates;clean-architecture;zeroalloc</PackageTags>
+    <Description>Two dotnet new Web API templates for the ZeroAlloc.* ecosystem: za-clean (Clean Architecture) and za-vertical-slice (Vertical Slice Architecture), both on ZeroAlloc.ORM with SQLite, published as Native AOT.</Description>
+    <PackageTags>dotnet-new;templates;clean-architecture;vertical-slice-architecture;zeroalloc</PackageTags>
     <PackageProjectUrl>https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates</PackageProjectUrl>
     <RepositoryUrl>https://github.com/ZeroAlloc-Net/ZeroAlloc.Templates</RepositoryUrl>
     <Authors>Marcel Roozekrans</Authors>
