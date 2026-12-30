@@ -7,7 +7,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- ZeroAlloc.* ecosystem (confirmed shipped versions). -->
-    <PackageVersion Include="ZeroAlloc.Mapping" Version="2.0.1" />
+    <PackageVersion Include="ZeroAlloc.Mapping" Version="2.0.2" />
     <PackageVersion Include="ZeroAlloc.Mediator" Version="7.0.4" />
     <PackageVersion Include="ZeroAlloc.Results" Version="2.0.0" />
     <PackageVersion Include="ZeroAlloc.ValueObjects" Version="4.0.0" />
